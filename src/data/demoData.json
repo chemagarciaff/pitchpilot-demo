@@ -1,0 +1,92 @@
+{
+  "user": {
+    "id": 1,
+    "name": "Laura Martin",
+    "email": "laura@pitchpilot.demo",
+    "password": "1234",
+    "companyId": 1
+  },
+  "company": {
+    "id": 1,
+    "name": "InmoNova",
+    "businessDescription": "Agencia inmobiliaria especializada en vivienda residencial en zonas urbanas.",
+    "targetCustomer": "Compradores de primera vivienda, familias y propietarios que quieren vender con acompanamiento profesional.",
+    "salesProcess": "Primero detectar motivacion y situacion real, despues presentar valor del inmueble y finalmente cerrar visita o reunion.",
+    "valueProposition": "Acompanamiento cercano, conocimiento del mercado local y filtrado de compradores cualificados.",
+    "commonObjections": [
+      "Es demasiado caro",
+      "No quiero exclusiva",
+      "Necesito pensarlo"
+    ],
+    "competitors": [
+      "otras agencias locales",
+      "portales inmobiliarios",
+      "venta entre particulares"
+    ],
+    "toneGuidelines": "Profesional, cercano, consultivo y sin presion agresiva.",
+    "goals": [
+      "cerrar visitas",
+      "captar propietarios",
+      "generar confianza"
+    ]
+  },
+  "scenarios": [
+    {
+      "id": 1,
+      "companyId": 1,
+      "title": "Comprador bloqueado por precio",
+      "description": "Lead con interes real en una vivienda familiar, pero muy sensible al precio final.",
+      "difficulty": "MEDIUM",
+      "customerProfile": "Hombre de 38 anos, casado, con un hijo. Busca vivienda para vivir, compara mucho, es racional y desconfiado.",
+      "propertyContext": "Piso de 3 habitaciones reformado, con garaje y buena ubicacion.",
+      "objections": [
+        "Es mas caro que otros pisos que he visto",
+        "Necesito consultarlo con mi pareja",
+        "No se si ahora es buen momento para comprar"
+      ],
+      "successCriteria": [
+        "Descubrir la motivacion real de compra",
+        "Defender el valor del inmueble",
+        "Cerrar una visita o siguiente paso"
+      ]
+    },
+    {
+      "id": 2,
+      "companyId": 1,
+      "title": "Propietaria indecisa con la exclusiva",
+      "description": "Propietaria que quiere vender, pero teme quedar atada a una sola agencia.",
+      "difficulty": "HARD",
+      "customerProfile": "Mujer de 52 anos, propietaria de un piso heredado. Quiere vender bien, pero ha tenido malas experiencias con comerciales insistentes.",
+      "propertyContext": "Vivienda de 2 habitaciones en zona centrica, buen potencial para inversores y parejas jovenes.",
+      "objections": [
+        "No quiero firmar exclusiva",
+        "Prefiero probar con varias agencias",
+        "No tengo prisa si eso me permite vender mas caro"
+      ],
+      "successCriteria": [
+        "Generar confianza sin presionar",
+        "Explicar el valor de la exclusiva con ejemplos concretos",
+        "Conseguir una reunion de valoracion"
+      ]
+    },
+    {
+      "id": 3,
+      "companyId": 1,
+      "title": "Compradora con urgencia y muchas dudas",
+      "description": "Cliente motivada por mudanza laboral, con urgencia real pero miedo a equivocarse.",
+      "difficulty": "EASY",
+      "customerProfile": "Mujer de 31 anos que se muda por trabajo. Tiene presupuesto aprobado, pero necesita seguridad antes de avanzar.",
+      "propertyContext": "Apartamento luminoso cerca del transporte publico y de su nueva oficina.",
+      "objections": [
+        "Me preocupa tomar una decision demasiado rapido",
+        "No conozco bien la zona",
+        "Quiero asegurarme de que no hay gastos ocultos"
+      ],
+      "successCriteria": [
+        "Confirmar urgencia, presupuesto y criterios de decision",
+        "Reducir incertidumbre con informacion concreta",
+        "Cerrar visita en las proximas 48 horas"
+      ]
+    }
+  ]
+}
